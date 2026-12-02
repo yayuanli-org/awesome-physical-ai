@@ -2,7 +2,7 @@
 
 ROB 599 · Lecture 14 · Dec 9, 2026.
 
-Debates 1 to 11 each argued two papers. This last session has no assigned papers. Each motion below comes from a debate the research community is having right now, and you argue it with what you read this term. These are the candidates, and the final choice may change before class.
+Every debate so far argued over assigned papers. This last session has none. Each motion below comes from a debate the research community is having right now, and you argue it with what you read this term. These are the candidates, and the final choice may change before class.
 
 ## Candidate motions
 
