@@ -36,6 +36,7 @@ New to the field? Start with the hub's [must-read list for students](https://yay
 | 11 | Nov 11 | Debate 9: multi-agent debate, argue vs. vote (Multiagent Debate, Debate or Vote) | [notes](lectures/11-multi-agent-debate/) |
 | 12 | Nov 18 | Debate 10: agent swarms, lead vs. no lead (Kimi K2.5 Agent Swarm, Scaling Agent Systems) | [notes](lectures/12-agent-swarms/) |
 | 13 | Dec 2 | Debate 11: mistake detection, what, when and where vs. why (MATT, AHA) | [notes](lectures/13-mistake-detection/) |
+| 14 | Dec 9 | Debate 12: where the field disagrees, five candidate motions, no papers | [notes](lectures/14-where-the-field-disagrees/) |
 
 [rec-01]: https://drive.google.com/drive/folders/18zV--WTfu6CAnnRQn_bmb5G-dYhG1pIa?usp=drive_link
 [rec-02]: https://drive.google.com/drive/folders/1xZwW5zkZeqtFxDe7pJFGo2LCX8mFH7Uo?usp=drive_link
